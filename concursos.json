@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T02:28:58-03:00",
+  "updatedAt": "2026-12-30T08:07:35-03:00",
   "contests": [
     {
       "id": "bcb-tecnico-2027",
@@ -209,8 +209,7 @@
       "exemption": "Conferir edital",
       "url": "https://www.imais.org.br/",
       "notes": "Exige ensino médio e curso de formação inicial de 40h oferecido pela Prefeitura; haverá prova objetiva e prova prática prevista para 03 ou 04/04/2027. Não exige residência local para agente de endemias.",
-      "compatibility": "CONFIRMADA — ensino médio completo.",
-      "isNew": true
+      "compatibility": "CONFIRMADA — ensino médio completo."
     },
     {
       "id": "taboao-almoxarife-2026",
@@ -336,8 +335,7 @@
       "exemption": "Conferir edital Quadrix",
       "url": "https://quadrix.org.br/informacoes/3077/",
       "notes": "Exige ensino médio completo. Benefícios: VR R$ 78,30 por dia trabalhado; VA R$ 1.155,60/mês; plano médico/odontológico sujeito à disponibilidade legal na sede; vale-transporte conforme legislação. Lotação em Brasília; regime CLT. Técnico em TI exige curso técnico em Informática; Técnico em Finanças exige técnico em Contabilidade e CRC, por isso não entram como elegíveis.",
-      "compatibility": "CONFIRMADA — ensino médio completo.",
-      "isNew": true
+      "compatibility": "CONFIRMADA — ensino médio completo."
     },
     {
       "id": "pirangi-agente-sanitario-2026",
@@ -358,8 +356,7 @@
       "exemption": "Isenção PcD encerrou em 13/12",
       "url": "https://portal.glconsultoria.com.br/edital/ver/353",
       "notes": "Requisito: Ensino médio completo. Salário-base informado pela Prefeitura; benefícios adicionais não quantificados. O candidato pode escolher apenas um emprego neste concurso.",
-      "compatibility": "CONFIRMADA — escolaridade de ensino médio; conferir requisitos complementares do edital.",
-      "isNew": true
+      "compatibility": "CONFIRMADA — escolaridade de ensino médio; conferir requisitos complementares do edital."
     },
     {
       "id": "pirangi-aux-campo-2026",
@@ -380,8 +377,7 @@
       "exemption": "Isenção PcD encerrou em 13/12",
       "url": "https://portal.glconsultoria.com.br/edital/ver/353",
       "notes": "Requisito: Ensino médio completo; conhecimentos de informática. Salário-base informado pela Prefeitura; benefícios adicionais não quantificados. O candidato pode escolher apenas um emprego neste concurso.",
-      "compatibility": "CONFIRMADA — escolaridade de ensino médio; conferir requisitos complementares do edital.",
-      "isNew": true
+      "compatibility": "CONFIRMADA — escolaridade de ensino médio; conferir requisitos complementares do edital."
     },
     {
       "id": "pirangi-aux-financas-2026",
@@ -402,8 +398,7 @@
       "exemption": "Isenção PcD encerrou em 13/12",
       "url": "https://portal.glconsultoria.com.br/edital/ver/353",
       "notes": "Requisito: Ensino médio. Salário-base informado pela Prefeitura; benefícios adicionais não quantificados. O candidato pode escolher apenas um emprego neste concurso.",
-      "compatibility": "CONFIRMADA — escolaridade de ensino médio; conferir requisitos complementares do edital.",
-      "isNew": true
+      "compatibility": "CONFIRMADA — escolaridade de ensino médio; conferir requisitos complementares do edital."
     },
     {
       "id": "pirangi-controlador-escolar-2026",
@@ -424,8 +419,7 @@
       "exemption": "Isenção PcD encerrou em 13/12",
       "url": "https://portal.glconsultoria.com.br/edital/ver/353",
       "notes": "Requisito: Ensino médio completo. Salário-base informado pela Prefeitura; benefícios adicionais não quantificados. O candidato pode escolher apenas um emprego neste concurso.",
-      "compatibility": "CONFIRMADA — escolaridade de ensino médio; conferir requisitos complementares do edital.",
-      "isNew": true
+      "compatibility": "CONFIRMADA — escolaridade de ensino médio; conferir requisitos complementares do edital."
     },
     {
       "id": "pirangi-cuidador-infantil-2026",
@@ -446,8 +440,7 @@
       "exemption": "Isenção PcD encerrou em 13/12",
       "url": "https://portal.glconsultoria.com.br/edital/ver/353",
       "notes": "Requisito: Ensino médio. Salário-base informado pela Prefeitura; benefícios adicionais não quantificados. O candidato pode escolher apenas um emprego neste concurso.",
-      "compatibility": "CONFIRMADA — escolaridade de ensino médio; conferir requisitos complementares do edital.",
-      "isNew": true
+      "compatibility": "CONFIRMADA — escolaridade de ensino médio; conferir requisitos complementares do edital."
     },
     {
       "id": "pirangi-cuidador-2026",
@@ -468,8 +461,7 @@
       "exemption": "Isenção PcD encerrou em 13/12",
       "url": "https://portal.glconsultoria.com.br/edital/ver/353",
       "notes": "Requisito: Ensino médio. Salário-base informado pela Prefeitura; benefícios adicionais não quantificados. O candidato pode escolher apenas um emprego neste concurso.",
-      "compatibility": "CONFIRMADA — escolaridade de ensino médio; conferir requisitos complementares do edital.",
-      "isNew": true
+      "compatibility": "CONFIRMADA — escolaridade de ensino médio; conferir requisitos complementares do edital."
     },
     {
       "id": "pirangi-escriturario-2026",
@@ -490,8 +482,7 @@
       "exemption": "Isenção PcD encerrou em 13/12",
       "url": "https://portal.glconsultoria.com.br/edital/ver/353",
       "notes": "Requisito: Ensino médio completo; informática. Salário-base informado pela Prefeitura; benefícios adicionais não quantificados. O candidato pode escolher apenas um emprego neste concurso.",
-      "compatibility": "CONFIRMADA — escolaridade de ensino médio; conferir requisitos complementares do edital.",
-      "isNew": true
+      "compatibility": "CONFIRMADA — escolaridade de ensino médio; conferir requisitos complementares do edital."
     },
     {
       "id": "pirangi-inspetor-2026",
@@ -512,8 +503,7 @@
       "exemption": "Isenção PcD encerrou em 13/12",
       "url": "https://portal.glconsultoria.com.br/edital/ver/353",
       "notes": "Requisito: Ensino médio completo; informática. Salário-base informado pela Prefeitura; benefícios adicionais não quantificados. O candidato pode escolher apenas um emprego neste concurso.",
-      "compatibility": "CONFIRMADA — escolaridade de ensino médio; conferir requisitos complementares do edital.",
-      "isNew": true
+      "compatibility": "CONFIRMADA — escolaridade de ensino médio; conferir requisitos complementares do edital."
     },
     {
       "id": "pirangi-monitor-transporte-2026",
@@ -534,8 +524,7 @@
       "exemption": "Isenção PcD encerrou em 13/12",
       "url": "https://portal.glconsultoria.com.br/edital/ver/353",
       "notes": "Requisito: Ensino médio completo; informática. Salário-base informado pela Prefeitura; benefícios adicionais não quantificados. O candidato pode escolher apenas um emprego neste concurso.",
-      "compatibility": "CONFIRMADA — escolaridade de ensino médio; conferir requisitos complementares do edital.",
-      "isNew": true
+      "compatibility": "CONFIRMADA — escolaridade de ensino médio; conferir requisitos complementares do edital."
     },
     {
       "id": "pirangi-tesoureiro-2026",
@@ -556,8 +545,7 @@
       "exemption": "Isenção PcD encerrou em 13/12",
       "url": "https://portal.glconsultoria.com.br/edital/ver/353",
       "notes": "Requisito: Ensino médio completo; conferir conhecimentos e atribuições no edital. Salário-base informado pela Prefeitura; benefícios adicionais não quantificados. O candidato pode escolher apenas um emprego neste concurso.",
-      "compatibility": "CONFIRMADA — escolaridade de ensino médio; conferir requisitos complementares do edital.",
-      "isNew": true
+      "compatibility": "CONFIRMADA — escolaridade de ensino médio; conferir requisitos complementares do edital."
     },
     {
       "id": "pirangi-zelador-2026",
@@ -578,8 +566,7 @@
       "exemption": "Isenção PcD encerrou em 13/12",
       "url": "https://portal.glconsultoria.com.br/edital/ver/353",
       "notes": "Requisito: Ensino médio completo. Salário-base informado pela Prefeitura; benefícios adicionais não quantificados. O candidato pode escolher apenas um emprego neste concurso.",
-      "compatibility": "CONFIRMADA — escolaridade de ensino médio; conferir requisitos complementares do edital.",
-      "isNew": true
+      "compatibility": "CONFIRMADA — escolaridade de ensino médio; conferir requisitos complementares do edital."
     },
     {
       "id": "pirangi-operador-maquinas-2026",
@@ -600,8 +587,7 @@
       "exemption": "Isenção PcD encerrou em 13/12",
       "url": "https://portal.glconsultoria.com.br/edital/ver/353",
       "notes": "Requisito: Ensino médio completo, CNH D ou E, curso de operador de máquinas pesadas e informática. Salário-base informado pela Prefeitura; benefícios adicionais não quantificados. O candidato pode escolher apenas um emprego neste concurso.",
-      "compatibility": "DEPENDE — exige CNH D/E e curso de operador de máquinas pesadas.",
-      "isNew": true
+      "compatibility": "DEPENDE — exige CNH D/E e curso de operador de máquinas pesadas."
     },
     {
       "id": "pirangi-agente-comunitario-2026",
@@ -622,8 +608,7 @@
       "exemption": "Isenção PcD encerrou em 13/12",
       "url": "https://portal.glconsultoria.com.br/edital/ver/353",
       "notes": "Exige residência na área de atuação e curso de formação inicial de 40h; residência em Pirangi/área não confirmada. Salário-base informado pela Prefeitura.",
-      "compatibility": "DEPENDE — somente se já residir na área de abrangência exigida.",
-      "isNew": true
+      "compatibility": "DEPENDE — somente se já residir na área de abrangência exigida."
     },
     {
       "id": "carmo-cachoeira-apoio-2026",
@@ -644,8 +629,7 @@
       "exemption": "Consultar edital; prazo específico não recuperado",
       "url": "https://portal.glconsultoria.com.br/edital/index/abertos",
       "notes": "Ensino médio completo. Atividades incluem manutenção e conservação do prédio, patrimônio/almoxarifado, apoio administrativo e eventos. Edital municipal vinculado no portal oficial.",
-      "compatibility": "CONFIRMADA — ensino médio completo; boa aderência a manutenção predial e apoio operacional.",
-      "isNew": true
+      "compatibility": "CONFIRMADA — ensino médio completo; boa aderência a manutenção predial e apoio operacional."
     },
     {
       "id": "nova-mamore-agente-administrativo-2026",
@@ -666,8 +650,7 @@
       "exemption": "Isenção reaberta até 30/12/2026 às 16h",
       "url": "https://novo.ibgpconcursos.com.br/",
       "notes": "Exige ensino médio completo. Concurso unificado: 87 vagas imediatas totais + CR; este cargo é da Câmara, com 3 vagas. Prova prevista para 21/02/2027. Taxa e datas conforme retificação; conferir horário local/edital atualizado.",
-      "compatibility": "CONFIRMADA — ensino médio completo.",
-      "isNew": true
+      "compatibility": "CONFIRMADA — ensino médio completo."
     },
     {
       "id": "itapira-copeiro-2026",
@@ -678,7 +661,6 @@
       "location": "Itapira, SP",
       "status": "Inscrições abertas",
       "kind": "tracking",
-      "isNew": true,
       "positions": "Cadastro reserva",
       "hours": "36/40h",
       "fee": "R$ 63,00",
@@ -700,7 +682,6 @@
       "location": "Itapira, SP",
       "status": "Inscrições abertas",
       "kind": "tracking",
-      "isNew": true,
       "positions": "Cadastro reserva",
       "hours": "40h",
       "fee": "R$ 63,00",
@@ -722,7 +703,6 @@
       "location": "Itapira, SP",
       "status": "Inscrições abertas",
       "kind": "tracking",
-      "isNew": true,
       "positions": "Cadastro reserva",
       "hours": "40h",
       "fee": "R$ 63,00",
@@ -744,7 +724,6 @@
       "location": "Itapira, SP",
       "status": "Inscrições abertas",
       "kind": "tracking",
-      "isNew": true,
       "positions": "Cadastro reserva",
       "hours": "40h",
       "fee": "R$ 63,00",
@@ -766,7 +745,6 @@
       "location": "Pirangi, SP",
       "status": "Inscrições abertas",
       "kind": "tracking",
-      "isNew": true,
       "positions": "1 vaga",
       "hours": "40h",
       "fee": "R$ 50,00",
@@ -778,6 +756,50 @@
       "url": "https://portal.glconsultoria.com.br/edital/ver/353",
       "notes": "A Prefeitura lista o cargo no bloco de ensino médio/técnico. Exigência complementar de experiência na área conforme edital. Candidato pode escolher apenas um emprego no concurso.",
       "compatibility": "CONFIRMADA QUANTO À ESCOLARIDADE — comprovar experiência exigida."
+    },
+    {
+      "id": "ifsudestemg-assistente-administracao-2026",
+      "org": "IF Sudeste MG",
+      "role": "Assistente em Administração",
+      "level": "Ensino médio completo ou médio profissionalizante",
+      "salary": "R$ 3.181,39 (vencimento básico inicial; benefícios não somados)",
+      "location": "Rio Pomba (2), Barbacena (1), São João del-Rei (1), Santos Dumont (1)",
+      "status": "Inscrições abertas",
+      "kind": "tracking",
+      "positions": "5 vagas",
+      "hours": "40h semanais",
+      "fee": "R$ 130,00",
+      "open": "21/12/2026 às 14h",
+      "close": "04/02/2027 às 23h59",
+      "payment": "Até 05/02/2027",
+      "exam": "21/03/2027; prova objetiva",
+      "exemption": "21 a 24/12/2026 (prazo encerrado)",
+      "url": "https://www.ifsudestemg.edu.br/editais/reitoria/concurso-servidor-efetivo/edital-no-10-2026-tecnico-administrativo-em-educacao/",
+      "notes": "Edital 10/2026. Exige ensino médio completo ou médio profissionalizante. Vencimento básico de nível D; auxílio-alimentação e demais vantagens conforme regras federais, valores não somados aqui. Ver retificação publicada na página oficial. Taxa de nível D R$130.",
+      "compatibility": "CONFIRMADA — requisito aceita ensino médio completo; Mecatrônica não é necessária.",
+      "isNew": true
+    },
+    {
+      "id": "iff-assistente-aluno-2026",
+      "org": "Instituto Federal Fluminense (IFF)",
+      "role": "Assistente de Aluno",
+      "level": "Ensino médio",
+      "salary": "Consultar quadro remuneratório do edital; valor não confirmado nesta checagem",
+      "location": "Unidades do IFFluminense; distribuição conforme edital",
+      "status": "Inscrições abertas",
+      "kind": "tracking",
+      "positions": "Vagas do cargo constam no Edital 53/2026; quantitativo individual não confirmado nesta checagem",
+      "hours": "40h semanais",
+      "fee": "R$ 95,00",
+      "open": "15/12/2026",
+      "close": "18/01/2027",
+      "payment": "Até 19/01/2027",
+      "exam": "04/04/2027; prova objetiva",
+      "exemption": "Até 18/12/2026 às 17h (encerrado)",
+      "url": "https://portal1.iff.edu.br/nossos-campi/reitoria/noticias/iff-abre-concurso-publico-com-vagas-para-docente-e-administrativo/",
+      "notes": "Edital 53/2026. O IFF informa 91 vagas no conjunto dos cargos administrativos; este registro é apenas para Assistente de Aluno. Confirmar no edital o quantitativo e vencimento específico antes da inscrição. Professor EBTT foi excluído por exigir nível superior.",
+      "compatibility": "CONFIRMADA quanto ao nível médio; verificar requisitos específicos do Anexo I do Edital 53/2026.",
+      "isNew": true
     }
   ]
 }
