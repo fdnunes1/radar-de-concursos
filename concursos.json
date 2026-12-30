@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T08:00:00-03:00",
+  "updatedAt": "2026-12-30T09:00:00-03:00",
   "contests": [
     {
       "id": "bcb-tecnico-2027",
@@ -776,8 +776,7 @@
       "exemption": "21 a 24/12/2026 (prazo encerrado)",
       "url": "https://www.ifsudestemg.edu.br/editais/reitoria/concurso-servidor-efetivo/edital-no-10-2026-tecnico-administrativo-em-educacao/",
       "notes": "Edital 10/2026. Exige ensino médio completo ou médio profissionalizante. Vencimento básico de nível D; auxílio-alimentação e demais vantagens conforme regras federais, valores não somados aqui. Ver retificação publicada na página oficial. Taxa de nível D R$130.",
-      "compatibility": "CONFIRMADA — requisito aceita ensino médio completo; Mecatrônica não é necessária.",
-      "isNew": true
+      "compatibility": "CONFIRMADA — requisito aceita ensino médio completo; Mecatrônica não é necessária."
     },
     {
       "id": "iff-assistente-aluno-2026",
@@ -798,8 +797,7 @@
       "exemption": "Prazo encerrado",
       "url": "https://portal1.iff.edu.br/nossos-campi/reitoria/noticias/iff-abre-concurso-publico-com-vagas-para-docente-e-administrativo/",
       "notes": "Edital 53/2026. A notícia oficial informa 91 vagas no conjunto administrativo; quantitativo específico e vencimento devem ser conferidos no edital. A notícia informa ensino médio para Assistente de Aluno.",
-      "compatibility": "CONFIRMADA quanto ao nível médio, sujeito aos requisitos do Anexo I.",
-      "isNew": true
+      "compatibility": "CONFIRMADA quanto ao nível médio, sujeito aos requisitos do Anexo I."
     },
     {
       "id": "mppe-servidores-2027",
@@ -820,7 +818,8 @@
       "exemption": "A definir",
       "url": "https://portal.mppe.mp.br/w/mppe-escolhe-a-fgv-como-banca-organizadora-do-concurso-p%C3%BAblico-que-ser%C3%A1-lançado",
       "notes": "MPPE anunciou oficialmente em 04/12/2026 que formalizou a escolha da FGV, publicada no Diário Oficial de 07/12. O órgão diz que cargos, vagas, inscrições e provas só serão conhecidos no edital. Não presumir cargo Técnico Ministerial sem edital.",
-      "compatibility": "Aguardando definição de cargos e requisitos."
+      "compatibility": "Aguardando definição de cargos e requisitos.",
+      "isNew": true
     },
     {
       "id": "mpsp-oficial-promotoria-2027",
@@ -841,7 +840,8 @@
       "exemption": "A definir",
       "url": "https://www.mpsp.mp.br/",
       "notes": "Aviso nº 899/2026-PGJ, de 06/11/2026, constitui comissão para concurso de Oficial de Promotoria I. A fonte secundária consultada reproduz o ato; consultar Diário Oficial/MPSP para o documento integral. Ainda não há edital nem inscrições.",
-      "compatibility": "A confirmar pelo edital; histórico do cargo exige ensino médio, mas validar novo edital."
+      "compatibility": "A confirmar pelo edital; histórico do cargo exige ensino médio, mas validar novo edital.",
+      "isNew": true
     },
     {
       "id": "ima-sc-tecnico-2026",
@@ -862,7 +862,8 @@
       "exemption": "Conforme edital retificado",
       "url": "https://concursos.furb.br/informacoes/584/",
       "notes": "Comunicado oficial do IMA: inscrições suspensas de 19/12/2026 a 04/01/2027 e reabertura em 05/01. O concurso contempla nível técnico e superior; conferir especialidade e requisito exato antes de avaliar diploma de Mecatrônica.",
-      "compatibility": "DEPENDE — confirmar especialidade e habilitação expressa no edital."
+      "compatibility": "DEPENDE — confirmar especialidade e habilitação expressa no edital.",
+      "isNew": true
     },
     {
       "id": "sorocaba-2026-agente-fiscalizacao",
@@ -883,7 +884,8 @@
       "exemption": "21 e 22/12/2026 (prazo encerrado)",
       "url": "https://www.concursosfcc.com.br/",
       "notes": "Concurso 02/2026. Prefeitura informa requisito de ensino médio completo para este conjunto de cargos. Conferir edital FCC para requisito individual, jornada, vencimento e taxa exata.",
-      "compatibility": "CONFIRMADA quanto à escolaridade média, sujeito ao quadro do edital."
+      "compatibility": "CONFIRMADA quanto à escolaridade média, sujeito ao quadro do edital.",
+      "isNew": true
     },
     {
       "id": "sorocaba-2026-agente-transito",
@@ -904,7 +906,8 @@
       "exemption": "21 e 22/12/2026 (prazo encerrado)",
       "url": "https://www.concursosfcc.com.br/",
       "notes": "Concurso 02/2026. Prefeitura informa ensino médio completo. Conferir exigências complementares, incluindo CNH se houver, no edital FCC.",
-      "compatibility": "CONFIRMADA quanto à escolaridade; verificar exigências complementares."
+      "compatibility": "CONFIRMADA quanto à escolaridade; verificar exigências complementares.",
+      "isNew": true
     },
     {
       "id": "osasco-tecnico-farmacia-2026",
@@ -925,7 +928,8 @@
       "exemption": "Conforme edital; janela inicial encerrada",
       "url": "https://www.vunesp.com.br/",
       "notes": "Edital 003/2026. Não elegível com Técnico em Mecatrônica: exige habilitação específica em Farmácia. Incluído para transparência, não como recomendação de candidatura.",
-      "compatibility": "NÃO ELEGÍVEL — exige Técnico em Farmácia."
+      "compatibility": "NÃO ELEGÍVEL — exige Técnico em Farmácia.",
+      "isNew": true
     },
     {
       "id": "nipoa-tecnico-enfermagem-2026",
@@ -946,7 +950,8 @@
       "exemption": "Conforme edital",
       "url": "https://portal.fenix.selecao.site/",
       "notes": "Edital nº 02/2026. Exige formação técnica específica em Enfermagem; não compatível com Mecatrônica.",
-      "compatibility": "NÃO ELEGÍVEL — habilitação específica em Enfermagem."
+      "compatibility": "NÃO ELEGÍVEL — habilitação específica em Enfermagem.",
+      "isNew": true
     },
     {
       "id": "taiaçu-agente-administrativo-2026",
@@ -967,7 +972,8 @@
       "exemption": "Conforme edital",
       "url": "https://www.inepam.org.br/",
       "notes": "Concurso 002/2026. A notícia oficial inclui Agente Administrativo entre os cargos, além de Técnico de Enfermagem. Conferir edital para vagas, salário, jornada e requisito exato.",
-      "compatibility": "CONFIRMADA quanto ao nível médio, sujeito ao edital."
+      "compatibility": "CONFIRMADA quanto ao nível médio, sujeito ao edital.",
+      "isNew": true
     },
     {
       "id": "miguel-alves-assistente-administrativo-2026",
@@ -988,7 +994,8 @@
       "exemption": "Conforme edital",
       "url": "https://copese.ufpi.br/concursos/selecoes-integradas-de-municipios-do-piaui/",
       "notes": "Edital 004/2026, concurso municipal com 117 vagas imediatas no conjunto e CR. A Prefeitura lista Assistente Administrativo; confirmar quantitativo e vencimento no anexo.",
-      "compatibility": "CONFIRMADA quanto ao ensino médio; conferir requisito do cargo no edital."
+      "compatibility": "CONFIRMADA quanto ao ensino médio; conferir requisito do cargo no edital.",
+      "isNew": true
     },
     {
       "id": "juazeiro-norte-concurso-2027",
@@ -1009,7 +1016,8 @@
       "exemption": "A definir",
       "url": "https://juazeirodonorte.ce.gov.br/informa/33136/prefeitura-de-juazeiro-do-norte-prev-aproximadamen",
       "notes": "Anúncio oficial de 28/12/2026. Contratação da banca prevista para janeiro, projeto de lei em fevereiro e edital previsto para abril após aprovação. 775 vagas previstas para médio/técnico; quantitativos e cargos podem mudar. Ainda sem edital.",
-      "compatibility": "Aguardando quadro oficial de cargos e habilitações."
+      "compatibility": "Aguardando quadro oficial de cargos e habilitações.",
+      "isNew": true
     }
   ]
 }
